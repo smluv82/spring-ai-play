@@ -1,0 +1,3 @@
+### ask
+GET {{spring-ai-play}}/api/v1/gemini/ask?question=비트코인_전망은_어때
+Content-Type: application/json
